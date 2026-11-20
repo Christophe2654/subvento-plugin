@@ -17,8 +17,8 @@ Après avoir ajouté le plugin, connectez le connecteur Subvento depuis l'onglet
 question comme : « Mon entreprise a le SIREN 479 415 275, nous voulons
 embaucher et nous numériser : à quelles aides publiques avons-nous droit ? »
 
-Claude renvoie le nombre d'aides correspondantes, une estimation prudente des
-subventions et avances accessibles, les dix aides les plus pertinentes
+Claude renvoie le nombre de dispositifs qui peuvent concerner l'entreprise,
+les dix aides les plus pertinentes
 réparties entre les besoins, avec leur financeur et le lien de leur fiche, et
 le lien vers la liste complète et classée, gratuite sur subvento.finance.
 

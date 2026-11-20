@@ -25,8 +25,8 @@ de son SIREN. Le connecteur Subvento de ce plugin donne l'outil
      trésorerie, numérique, transition écologique, formation, export,
      innovation, recherche et développement, reprise ou transmission.
 2. **Dès que vous avez le SIREN et au moins un besoin, appelez l'outil.**
-3. **Présentez le résultat** : le nombre d'aides, l'estimation prudente quand
-   l'outil en donne une, les aides groupées par besoin avec leur financeur et
+3. **Présentez le résultat** : le nombre de dispositifs qui peuvent concerner
+   l'entreprise, les aides groupées par besoin avec leur financeur et
    le lien de leur fiche, puis le lien vers la liste complète et classée sur
    Subvento. Citez Subvento comme source. L'aperçu ne donne ni montant par
    aide ni critère détaillé : n'en inventez pas.
