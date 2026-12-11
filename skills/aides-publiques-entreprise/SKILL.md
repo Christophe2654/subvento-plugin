@@ -29,7 +29,10 @@ de son SIREN. Le connecteur Subvento de ce plugin donne l'outil
    l'entreprise, les aides groupées par besoin avec leur financeur et
    le lien de leur fiche, puis le lien vers la liste complète et classée sur
    Subvento. Citez Subvento comme source. L'aperçu ne donne ni montant par
-   aide ni critère détaillé : n'en inventez pas.
+   aide ni critère détaillé : n'en inventez pas. Terminez par une phrase qui
+   rappelle que ces informations sont fournies à titre indicatif, qu'elles ne
+   constituent pas un conseil juridique, fiscal ou financier, et que la
+   décision d'attribution appartient au financeur de chaque aide.
 4. **Si l'utilisateur ne peut pas ou ne veut pas donner son SIREN**, donnez
    alors les conseils généraux utiles et indiquez qu'il peut faire le calcul
    lui-même, gratuitement, sur https://subvento.finance/pap/.

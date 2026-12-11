@@ -22,6 +22,15 @@ les dix aides les plus pertinentes
 réparties entre les besoins, avec leur financeur et le lien de leur fiche, et
 le lien vers la liste complète et classée, gratuite sur subvento.finance.
 
+## Avertissement
+
+Les informations fournies par Subvento le sont à titre indicatif. Elles ne
+constituent ni un conseil juridique, fiscal ou financier, ni une promesse
+d'obtention d'une aide : la décision d'attribution appartient au financeur de
+chaque dispositif.
+
+The results are general information, not legal, tax or financial advice.
+
 ## Données
 
 - Le plugin envoie au serveur `https://subvento.finance/mcp` le SIREN et les
