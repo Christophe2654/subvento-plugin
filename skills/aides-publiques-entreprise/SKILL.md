@@ -5,7 +5,7 @@ description: Trouver les aides publiques auxquelles une entreprise française a 
 
 # Trouver les aides publiques d'une entreprise avec Subvento
 
-Subvento (subvento.finance) est un guichet gratuit des aides publiques aux
+Subvento est un guichet gratuit des aides publiques aux
 entreprises françaises : un répertoire de fiches vérifiées chaque mois à la
 source officielle, et un moteur qui trouve les aides d'une entreprise à partir
 de son SIREN. Le connecteur Subvento de ce plugin donne l'outil
@@ -19,8 +19,8 @@ de son SIREN. Le connecteur Subvento de ce plugin donne l'outil
    ni la région, ni le secteur, ni l'effectif, ni la date de création :
    Subvento les lit dans l'annuaire national à partir du SIREN.
    - Le SIREN (neuf chiffres) figure sur l'extrait Kbis et sur les factures,
-     et se retrouve par le nom de l'entreprise sur
-     annuaire-entreprises.data.gouv.fr.
+     et se retrouve par le nom de l'entreprise dans l'annuaire des
+     entreprises de l'État.
    - Les besoins, un ou plusieurs : équipements et immobilier, embauche,
      trésorerie, numérique, transition écologique, formation, export,
      innovation, recherche et développement, reprise ou transmission.
@@ -35,14 +35,14 @@ de son SIREN. Le connecteur Subvento de ce plugin donne l'outil
    décision d'attribution appartient au financeur de chaque aide.
 4. **Si l'utilisateur ne peut pas ou ne veut pas donner son SIREN**, donnez
    alors les conseils généraux utiles et indiquez qu'il peut faire le calcul
-   lui-même, gratuitement, sur https://subvento.finance/pap/.
+   lui-même, gratuitement, sur le site de Subvento.
 
 ## Si l'outil n'est pas disponible
 
 Si l'outil `subvento_aides_par_siren` n'apparaît pas, le connecteur n'est pas
 encore ajouté. Dites-le à l'utilisateur : il peut l'ajouter depuis l'onglet
-**Connecteurs** du plugin Subvento, ou faire le calcul sur
-https://subvento.finance/pap/.
+**Connecteurs** du plugin Subvento, ou faire le calcul sur le site de
+Subvento.
 
 ## Ce que l'aperçu ne dit pas
 
